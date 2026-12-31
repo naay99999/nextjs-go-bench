@@ -1,0 +1,11 @@
+node_modules/
+.next/
+next-env.d.ts
+.DS_Store
+*.tsbuildinfo
+.env*
+results/run.log
+# article drafts and their images stay local
+article.md
+medium/
+bench/make-tables.mjs
