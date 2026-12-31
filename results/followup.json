@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-31T09:06:38.611Z",
+  "seconds": 15,
+  "rounds": 3,
+  "summary": {
+    "probes": [
+      {
+        "load": "idle",
+        "report": "-",
+        "ping": "ts",
+        "p50": 5.45,
+        "p99": 9.72,
+        "reportsPerSecond": 0,
+        "failed": 0
+      },
+      {
+        "load": "idle",
+        "report": "-",
+        "ping": "go",
+        "p50": 3.83,
+        "p99": 5.48,
+        "reportsPerSecond": 0,
+        "failed": 0
+      },
+      {
+        "load": "100 reports/s",
+        "report": "ts",
+        "ping": "ts",
+        "p50": 6.21,
+        "p99": 8.31,
+        "reportsPerSecond": 100.02,
+        "failed": 0
+      },
+      {
+        "load": "100 reports/s",
+        "report": "ts",
+        "ping": "go",
+        "p50": 6.2,
+        "p99": 9.73,
+        "reportsPerSecond": 100.02,
+        "failed": 0
+      },
+      {
+        "load": "100 reports/s",
+        "report": "go",
+        "ping": "ts",
+        "p50": 3.81,
+        "p99": 8.57,
+        "reportsPerSecond": 100.03,
+        "failed": 0
+      },
+      {
+        "load": "100 reports/s",
+        "report": "go",
+        "ping": "go",
+        "p50": 2,
+        "p99": 7.22,
+        "reportsPerSecond": 100.03,
+        "failed": 0
+      },
+      {
+        "load": "50 connections",
+        "report": "ts",
+        "ping": "ts",
+        "p50": 11806.99,
+        "p99": 15195.84,
+        "reportsPerSecond": 171.17,
+        "failed": 395
+      },
+      {
+        "load": "50 connections",
+        "report": "ts",
+        "ping": "go",
+        "p50": 12088.36,
+        "p99": 15341.07,
+        "reportsPerSecond": 160.97,
+        "failed": 413
+      },
+      {
+        "load": "50 connections",
+        "report": "go",
+        "ping": "ts",
+        "p50": 3.05,
+        "p99": 29.56,
+        "reportsPerSecond": 4513.73,
+        "failed": 0
+      },
+      {
+        "load": "50 connections",
+        "report": "go",
+        "ping": "go",
+        "p50": 6.39,
+        "p99": 59.76,
+        "reportsPerSecond": 4294.21,
+        "failed": 0
+      }
+    ],
+    "thumbnail": [
+      {
+        "limit": 0,
+        "rps": 53.29,
+        "p50": 899,
+        "p99": 1260,
+        "cpuMs": 170.62,
+        "rssMb": 1813.72,
+        "failed": 0
+      },
+      {
+        "limit": 4,
+        "rps": 30.56,
+        "p50": 1628,
+        "p99": 1752,
+        "cpuMs": 130.7,
+        "rssMb": 353.86,
+        "failed": 0
+      },
+      {
+        "limit": 10,
+        "rps": 48.45,
+        "p50": 1008,
+        "p99": 1179,
+        "cpuMs": 185.56,
+        "rssMb": 608.19,
+        "failed": 0
+      },
+      {
+        "limit": 20,
+        "rps": 43.15,
+        "p50": 1142,
+        "p99": 1364,
+        "cpuMs": 215.81,
+        "rssMb": 943.67,
+        "failed": 0
+      },
+      {
+        "limit": "sharp",
+        "rps": 243.36,
+        "p50": 205,
+        "p99": 231,
+        "cpuMs": 18.07,
+        "rssMb": 304.2,
+        "failed": 0
+      }
+    ]
+  },
+  "probes": [
+    {
+      "round": 1,
+      "load": "idle",
+      "report": "-",
+      "ping": "ts",
+      "p50": 3.7038749999992433,
+      "p99": 11.437374999999975,
+      "reportsPerSecond": 0,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "load": "idle",
+      "report": "-",
+      "ping": "go",
+      "p50": 2.7381249999998545,
+      "p99": 6.8052499999976135,
+      "reportsPerSecond": 0,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "load": "100 reports/s",
+      "report": "ts",
+      "ping": "ts",
+      "p50": 6.787665999996534,
+      "p99": 34.86504099999729,
+      "reportsPerSecond": 100.02179378549806,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "load": "100 reports/s",
+      "report": "ts",
+      "ping": "go",
+      "p50": 6.200375000000349,
+      "p99": 9.73270799999591,
+      "reportsPerSecond": 100.02084820346461,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "load": "100 reports/s",
+      "report": "go",
+      "ping": "ts",
+      "p50": 3.526625000013155,
+      "p99": 7.819917000000714,
+      "reportsPerSecond": 100.02826149012476,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "load": "100 reports/s",
+      "report": "go",
+      "ping": "go",
+      "p50": 1.9205829999991693,
+      "p99": 99.31658299999253,
+      "reportsPerSecond": 100.02896759931441,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "load": "50 connections",
+      "report": "ts",
+      "ping": "ts",
+      "p50": 11428.902708000009,
+      "p99": 14880.116957999999,
+      "reportsPerSecond": 173.43503419253022,
+      "failed": 128
+    },
+    {
+      "round": 1,
+      "load": "50 connections",
+      "report": "ts",
+      "ping": "go",
+      "p50": 12118.383541000017,
+      "p99": 15411.690332999977,
+      "reportsPerSecond": 158.4955286691215,
+      "failed": 138
+    },
+    {
+      "round": 1,
+      "load": "50 connections",
+      "report": "go",
+      "ping": "ts",
+      "p50": 3.3619590000016615,
+      "p99": 56.81066700001247,
+      "reportsPerSecond": 3629.2477643345605,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "load": "50 connections",
+      "report": "go",
+      "ping": "go",
+      "p50": 6.589583999972092,
+      "p99": 68.1054169999843,
+      "reportsPerSecond": 4294.055760126249,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "load": "idle",
+      "report": "-",
+      "ping": "ts",
+      "p50": 5.4452499999897555,
+      "p99": 8.508417000004556,
+      "reportsPerSecond": 0,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "load": "idle",
+      "report": "-",
+      "ping": "go",
+      "p50": 3.8349169999710284,
+      "p99": 5.4725840000319295,
+      "reportsPerSecond": 0,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "load": "100 reports/s",
+      "report": "ts",
+      "ping": "ts",
+      "p50": 6.206833000003826,
+      "p99": 8.312125000054948,
+      "reportsPerSecond": 100.02315974670731,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "load": "100 reports/s",
+      "report": "ts",
+      "ping": "go",
+      "p50": 6.3179159999708645,
+      "p99": 15.80058400001144,
+      "reportsPerSecond": 100.01625176708616,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "load": "100 reports/s",
+      "report": "go",
+      "ping": "ts",
+      "p50": 3.8081660000025295,
+      "p99": 10.415333000011742,
+      "reportsPerSecond": 100.03074080496158,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "load": "100 reports/s",
+      "report": "go",
+      "ping": "go",
+      "p50": 1.999500000034459,
+      "p99": 7.2192919999943115,
+      "reportsPerSecond": 100.02163472170453,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "load": "50 connections",
+      "report": "ts",
+      "ping": "ts",
+      "p50": 11907.78683300002,
+      "p99": 15294.197249999968,
+      "reportsPerSecond": 164.86059968437664,
+      "failed": 134
+    },
+    {
+      "round": 2,
+      "load": "50 connections",
+      "report": "ts",
+      "ping": "go",
+      "p50": 12009.981040999992,
+      "p99": 15318.86262499995,
+      "reportsPerSecond": 160.96791162546026,
+      "failed": 137
+    },
+    {
+      "round": 2,
+      "load": "50 connections",
+      "report": "go",
+      "ping": "ts",
+      "p50": 3.0532080000266433,
+      "p99": 21.746500000008382,
+      "reportsPerSecond": 4833.684210526316,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "load": "50 connections",
+      "report": "go",
+      "ping": "go",
+      "p50": 6.393875000008848,
+      "p99": 59.76487499999348,
+      "reportsPerSecond": 4442.293529721199,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "load": "idle",
+      "report": "-",
+      "ping": "ts",
+      "p50": 5.547041999991052,
+      "p99": 9.722791999927722,
+      "reportsPerSecond": 0,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "load": "idle",
+      "report": "-",
+      "ping": "go",
+      "p50": 3.890540999942459,
+      "p99": 5.476958999992348,
+      "reportsPerSecond": 0,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "load": "100 reports/s",
+      "report": "ts",
+      "ping": "ts",
+      "p50": 6.163749999948777,
+      "p99": 7.48637499997858,
+      "reportsPerSecond": 100.0255054088633,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "load": "100 reports/s",
+      "report": "ts",
+      "ping": "go",
+      "p50": 6.156208000029437,
+      "p99": 8.323333000065759,
+      "reportsPerSecond": 100.0188873350613,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "load": "100 reports/s",
+      "report": "go",
+      "ping": "ts",
+      "p50": 3.9579170000506565,
+      "p99": 8.570542000001296,
+      "reportsPerSecond": 100.02772808107022,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "load": "100 reports/s",
+      "report": "go",
+      "ping": "go",
+      "p50": 2.3215419999323785,
+      "p99": 5.535000000032596,
+      "reportsPerSecond": 100.03384916957519,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "load": "50 connections",
+      "report": "ts",
+      "ping": "ts",
+      "p50": 11806.99358400004,
+      "p99": 15195.843540999922,
+      "reportsPerSecond": 171.1730668069437,
+      "failed": 133
+    },
+    {
+      "round": 3,
+      "load": "50 connections",
+      "report": "ts",
+      "ping": "go",
+      "p50": 12088.356249999953,
+      "p99": 15341.07124999992,
+      "reportsPerSecond": 161.94736842105263,
+      "failed": 138
+    },
+    {
+      "round": 3,
+      "load": "50 connections",
+      "report": "go",
+      "ping": "ts",
+      "p50": 3.034332999959588,
+      "p99": 29.55837500002235,
+      "reportsPerSecond": 4513.729615991583,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "load": "50 connections",
+      "report": "go",
+      "ping": "go",
+      "p50": 5.910832999972627,
+      "p99": 58.6105830000015,
+      "reportsPerSecond": 4294.210526315789,
+      "failed": 0
+    }
+  ],
+  "thumbs": [
+    {
+      "round": 1,
+      "limit": 0,
+      "rps": 52.5965379494008,
+      "p50": 910,
+      "p99": 1347,
+      "cpuMs": 168.22784810126583,
+      "rssMb": 1916.453125,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "limit": 4,
+      "rps": 30.11968085106383,
+      "p50": 1659,
+      "p99": 1742,
+      "cpuMs": 133.3774834437086,
+      "rssMb": 354.609375,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "limit": 10,
+      "rps": 48.448844884488445,
+      "p50": 980,
+      "p99": 1457,
+      "cpuMs": 182.724795640327,
+      "rssMb": 646.9375,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "limit": 20,
+      "rps": 26.77740863787375,
+      "p50": 1795,
+      "p99": 2149,
+      "cpuMs": 259.90074441687347,
+      "rssMb": 883.296875,
+      "failed": 0
+    },
+    {
+      "round": 1,
+      "limit": "sharp",
+      "rps": 266.7332002661344,
+      "p50": 187,
+      "p99": 208,
+      "cpuMs": 16.497879770516338,
+      "rssMb": 309.796875,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "limit": 0,
+      "rps": 55.518836748182416,
+      "p50": 865,
+      "p99": 1260,
+      "cpuMs": 170.61904761904762,
+      "rssMb": 1787.734375,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "limit": 4,
+      "rps": 31.075697211155376,
+      "p50": 1598,
+      "p99": 1752,
+      "cpuMs": 129.33760683760684,
+      "rssMb": 353.859375,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "limit": 10,
+      "rps": 50.528401585204755,
+      "p50": 1008,
+      "p99": 1130,
+      "cpuMs": 185.55555555555554,
+      "rssMb": 608.078125,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "limit": 20,
+      "rps": 44.66403162055336,
+      "p50": 1096,
+      "p99": 1348,
+      "cpuMs": 209.67551622418884,
+      "rssMb": 987.09375,
+      "failed": 0
+    },
+    {
+      "round": 2,
+      "limit": "sharp",
+      "rps": 243.35989375830013,
+      "p50": 205,
+      "p99": 235,
+      "cpuMs": 18.07094133697135,
+      "rssMb": 304.203125,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "limit": 0,
+      "rps": 53.293413173652695,
+      "p50": 899,
+      "p99": 1257,
+      "cpuMs": 172.13483146067415,
+      "rssMb": 1813.71875,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "limit": 4,
+      "rps": 30.564784053156146,
+      "p50": 1628,
+      "p99": 1794,
+      "cpuMs": 130.69565217391303,
+      "rssMb": 345.703125,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "limit": 10,
+      "rps": 46.454605699138504,
+      "p50": 1070,
+      "p99": 1179,
+      "cpuMs": 199.98573466476464,
+      "rssMb": 608.1875,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "limit": 20,
+      "rps": 43.150231634679024,
+      "p50": 1142,
+      "p99": 1364,
+      "cpuMs": 215.81288343558282,
+      "rssMb": 943.671875,
+      "failed": 0
+    },
+    {
+      "round": 3,
+      "limit": "sharp",
+      "rps": 239.05522288755822,
+      "p50": 209,
+      "p99": 231,
+      "cpuMs": 18.419148344002224,
+      "rssMb": 302.453125,
+      "failed": 0
+    }
+  ]
+}

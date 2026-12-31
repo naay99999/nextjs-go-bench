@@ -6,6 +6,8 @@ import (
 	"image"
 	"image/jpeg"
 	"net/http"
+	"os"
+	"strconv"
 
 	"golang.org/x/image/draw"
 )
@@ -13,7 +15,24 @@ import (
 //go:embed photo.jpg
 var source []byte
 
+// THUMBNAIL_LIMIT caps how many images are resized at once. Unset means no cap.
+var slots = func() chan struct{} {
+	n, err := strconv.Atoi(os.Getenv("THUMBNAIL_LIMIT"))
+	if err != nil || n < 1 {
+		return nil
+	}
+	return make(chan struct{}, n)
+}()
+
 func GET(w http.ResponseWriter, r *http.Request) {
+	if slots != nil {
+		select {
+		case slots <- struct{}{}:
+			defer func() { <-slots }()
+		case <-r.Context().Done():
+			return
+		}
+	}
 	img, err := jpeg.Decode(bytes.NewReader(source))
 	if err != nil {
 		http.Error(w, "decode failed", http.StatusInternalServerError)

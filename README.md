@@ -10,6 +10,10 @@ Three Next.js API routes, each written in TypeScript and in Go (experimental `ro
 
 Measured on an Apple M4 (10 cores) with Node 26.13.0, Next.js 16.5.3 and Go 1.27.3; median of 3 runs of 15 seconds. The load generator ran on the same machine, so treat the ratios as a guide. Raw numbers are in [`results/results.json`](results/results.json).
 
+## Follow-up
+
+[FOLLOWUP.md](FOLLOWUP.md): whether the report route makes other routes wait, and what a concurrency limit does to the Go thumbnail route.
+
 ## Run it
 
 Needs Bun, Node and Go 1.24 or newer. Ports 4100 and 4200 must be free.
@@ -27,5 +31,7 @@ A full run takes about 13 minutes. For a quick check: `SECONDS=2 ROUNDS=1 node b
 
 - `app/api/ts/*` and `app/api/go/*`: the route pairs
 - `bench/run.mjs`: checks that both versions agree, then measures them
+- `bench/lib.mjs`: server, load and measurement helpers
+- `bench/followup*.mjs`: the follow-up experiments
 - `bench/upstream.mjs`: the 100 ms API
 - `bench/make-photo.mjs`: generates the test image
